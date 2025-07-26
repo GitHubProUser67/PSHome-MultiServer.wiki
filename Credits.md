@@ -16,3 +16,5 @@ Those are the external projects that are part of this server solution (even if m
 - https://github.com/civ4-mp/miniircd
 - https://github.com/assumenothing/Tommunism.SoftFloat
 - https://github.com/zetoken/JSon-Editor/tree/master
+- https://github.com/LittleBigRefresh/NPTicket
+- https://github.com/Slendy/PubKeyFinder
