@@ -18,3 +18,4 @@ Those are the external projects that are part of this server solution (even if m
 - https://github.com/zetoken/JSon-Editor/tree/master
 - https://github.com/LittleBigRefresh/NPTicket
 - https://github.com/Slendy/PubKeyFinder
+- https://github.com/teknogods/eaEmu
